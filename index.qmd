@@ -24,7 +24,9 @@ I am a fifth-year PhD candidate in Economics at the California Institute of Tech
 <p class="about-links">
   <a href="mailto:szhang8@caltech.edu">Email</a>
   <span aria-hidden="true">·</span>
-  <a href="cv/Jake_CV.pdf">Curriculum vitae</a>
+  <a href="cv/Jake_CV.pdf">Academic CV</a>
+  <span aria-hidden="true">·</span>
+  <a href="cv/Jake_CV_industry.pdf">Industry CV</a>
   <!-- <span aria-hidden="true">·</span>
   <a href="https://github.com/szhangbi">GitHub</a> -->
 </p>
